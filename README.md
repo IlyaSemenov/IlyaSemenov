@@ -69,6 +69,7 @@ Here's what I've built:
 
 - [`vue-form-submit`](https://github.com/IlyaSemenov/vue-form-submit) — Small Vue 3 composables for form submission and optional Standard Schema validation.
 - [`vue-router-navigation`](https://github.com/IlyaSemenov/vue-router-navigation) — Navigation helpers for deeply nested Vue Router paths.
+- [`vue-grab-scroll`](https://github.com/IlyaSemenov/vue-grab-scroll) — Vue composable and directive that scroll a container when the user drags it with the mouse.
 - [`orpc-vue`](https://github.com/IlyaSemenov/rpc-vue/tree/main/packages/orpc-vue) — oRPC integration for Vue and Nuxt with TanStack Vue Query composables.
 - [`trpc-vue`](https://github.com/IlyaSemenov/rpc-vue/tree/main/packages/trpc-vue) — tRPC integration for Vue and Nuxt with TanStack Vue Query composables.
 - [`nuxt-request-context`](https://github.com/IlyaSemenov/nuxt-request-context) — Provide typed request-specific data to Nuxt before the initial render.
