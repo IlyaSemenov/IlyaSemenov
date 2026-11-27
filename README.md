@@ -125,6 +125,7 @@ Here's what I've built:
 - [`changesets-local`](https://github.com/IlyaSemenov/changesets-local) — Release Changesets packages and monorepos from your terminal, without a Version pull request or CI publishing.
 - [`sops-env`](https://github.com/IlyaSemenov/sops-env) — Print the env section of a SOPS-encrypted file as `KEY=VALUE` lines, optionally with base64-encoded values.
 - [`gitlab-ci-git-push`](https://github.com/IlyaSemenov/gitlab-ci-git-push) — Push repository changes from GitLab CI.
+- [`vitepress-comparison`](https://github.com/IlyaSemenov/vitepress-comparison) — Feature comparison matrix for VitePress sites that shows how your library and its alternatives support each feature, with notes and links to evidence.
 
 <details>
 <summary><strong>Earlier work</strong></summary>
