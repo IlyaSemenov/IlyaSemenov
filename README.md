@@ -13,7 +13,7 @@ Here's what I've built:
   - [`kern-jobs`](https://github.com/IlyaSemenov/kern-jobs) — Type-safe PostgreSQL job queue with transactional enqueue, deduplication, debouncing, batching, sequential queues, and lease-based recovery.
   - [`kern-migrations`](https://github.com/IlyaSemenov/kern-orm/tree/main/packages/migrations) — Write PostgreSQL migrations with schema helpers, SQL, or TypeScript functions, ship them in a package, and test them.
   - [`kern-db`](https://github.com/IlyaSemenov/kern-orm/tree/main/packages/db) — The database layer under the other kern packages: ambient transactions, typed SQL queries, and test transactions.
-- [`ripple-di`](https://github.com/IlyaSemenov/ripple-di) — Next-generation DI for TypeScript with async scopes, transitive overrides, and automatic resource cleanup.
+- [`ripple-di`](https://github.com/IlyaSemenov/ripple-di) — Next-generation dependency injection for TypeScript: override one dependency, and only what depends on it is rebuilt.
 
 ### General-purpose libraries
 
