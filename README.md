@@ -17,6 +17,7 @@ Here's what I've built:
 
 ### General-purpose libraries
 
+- [`fehler`](https://github.com/IlyaSemenov/fehler) — Typed errors for TypeScript: expected failures as values, unexpected failures as exceptions.
 - [`async-dedupe`](https://github.com/IlyaSemenov/async-dedupe) — Deduplicate concurrent calls to an async function.
 - [`json-mark`](https://github.com/IlyaSemenov/json-mark) — Serialize custom types in JSON with tagged strings.
 - [`intl-formats`](https://github.com/IlyaSemenov/intl-formats) — Functional wrappers around `Intl.DateTimeFormat` and `Intl.NumberFormat`.
