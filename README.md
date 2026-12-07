@@ -102,10 +102,13 @@ Here's what I've built:
 
 ## Coding agents
 
-- [`bb-plugin-git-sieve`](https://github.com/IlyaSemenov/bb-plugin-git-sieve) — Plugin for the [bb](https://getbb.app) agentic IDE: review your agent's changes as it works, stage what you approve with a keypress, and see what's left to review.
-- [`top-down-review-skill`](https://github.com/IlyaSemenov/top-down-review-skill) — Code review that starts from the task, not the diff: purpose, target solution, then implementation.
-- [`agent-review-skill`](https://github.com/IlyaSemenov/agent-review-skill) — Iterative code, diff, and plan reviews through another CLI coding agent.
-- [`pi-transcript-skill`](https://github.com/IlyaSemenov/pi-transcript-skill) — Extract clean conversational transcripts from pi.dev session files.
+- **[bb](https://getbb.app) plugins**:
+  - [`bb-plugin-git-sieve`](https://github.com/IlyaSemenov/bb-plugin-git-sieve) — Review your agent's changes as it works, stage what you approve with a keypress, and see what's left to review.
+  - [`bb-plugin-terminal-plus`](https://github.com/IlyaSemenov/bb-plugin-terminal-plus) — Terminal tabs in a thread's side panel, split into panes iTerm2-style.
+- **Skills**:
+  - [`top-down-review-skill`](https://github.com/IlyaSemenov/top-down-review-skill) — Code review that starts from the task, not the diff: purpose, target solution, then implementation.
+  - [`agent-review-skill`](https://github.com/IlyaSemenov/agent-review-skill) — Iterative code, diff, and plan reviews through another CLI coding agent.
+  - [`pi-transcript-skill`](https://github.com/IlyaSemenov/pi-transcript-skill) — Extract clean conversational transcripts from pi.dev session files.
 
 ## Applications and integrations
 
