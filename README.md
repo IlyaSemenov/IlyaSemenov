@@ -105,6 +105,7 @@ Here's what I've built:
 - **[bb](https://getbb.app) plugins**:
   - [`bb-plugin-git-sieve`](https://github.com/IlyaSemenov/bb-plugin-git-sieve) — Review your agent's changes as it works, stage what you approve with a keypress, and see what's left to review.
   - [`bb-plugin-terminal-plus`](https://github.com/IlyaSemenov/bb-plugin-terminal-plus) — Terminal tabs in a thread's side panel, split into panes iTerm2-style.
+  - [`bb-plugin-empty-thread`](https://github.com/IlyaSemenov/bb-plugin-empty-thread) — Create threads without sending an initial message to an agent.
 - **Skills**:
   - [`top-down-review-skill`](https://github.com/IlyaSemenov/top-down-review-skill) — Code review that starts from the task, not the diff: purpose, target solution, then implementation.
   - [`agent-review-skill`](https://github.com/IlyaSemenov/agent-review-skill) — Iterative code, diff, and plan reviews through another CLI coding agent.
