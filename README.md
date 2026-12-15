@@ -104,7 +104,7 @@ Here's what I've built:
 ## Coding agents
 
 - **[bb](https://getbb.app) plugins**:
-  - [`bb-plugin-git-sieve`](https://github.com/IlyaSemenov/bb-plugin-git-sieve) — Review your agent's changes as it works, stage what you approve with a keypress, and see what's left to review.
+  - [`bb-plugin-git-plus`](https://github.com/IlyaSemenov/bb-plugin-git-plus) — Keyboard-first Git client to review your agent's changes as it works, stage what you approve with a keypress, and commit and push without leaving the thread.
   - [`bb-plugin-terminal-plus`](https://github.com/IlyaSemenov/bb-plugin-terminal-plus) — Terminal tabs in a thread's side panel, split into panes iTerm2-style.
   - [`bb-plugin-empty-thread`](https://github.com/IlyaSemenov/bb-plugin-empty-thread) — Create threads without sending an initial message to an agent.
 - **Skills**:
