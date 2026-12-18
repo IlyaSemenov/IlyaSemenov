@@ -6,17 +6,18 @@ Here's what I've built:
 
 ## TypeScript and Node.js
 
-### Main projects
+### Kern
 
-- **kern** — PostgreSQL toolkit for TypeScript:
-  - [`kern-orm`](https://github.com/IlyaSemenov/kern-orm) — Fully typed relational query builder for PostgreSQL with ambient transactions and single-query relation loading.
-  - [`kern-jobs`](https://github.com/IlyaSemenov/kern-jobs) — Type-safe PostgreSQL job queue with transactional enqueue, deduplication, debouncing, batching, sequential queues, and lease-based recovery.
-  - [`kern-migrations`](https://github.com/IlyaSemenov/kern-orm/tree/main/packages/migrations) — Write PostgreSQL migrations with schema helpers, SQL, or TypeScript functions, ship them in a package, and test them.
-  - [`kern-db`](https://github.com/IlyaSemenov/kern-orm/tree/main/packages/db) — The database layer under the other kern packages: ambient transactions, typed SQL queries, and test transactions.
-- [`ripple-di`](https://github.com/IlyaSemenov/ripple-di) — Next-generation dependency injection for TypeScript: override one dependency, and only what depends on it is rebuilt.
+PostgreSQL toolkit for TypeScript:
+
+- [`kern-orm`](https://github.com/IlyaSemenov/kern-orm) — Fully typed relational query builder for PostgreSQL with ambient transactions and single-query relation loading.
+- [`kern-jobs`](https://github.com/IlyaSemenov/kern-jobs) — Type-safe PostgreSQL job queue with transactional enqueue, deduplication, debouncing, batching, sequential queues, and lease-based recovery.
+- [`kern-migrations`](https://github.com/IlyaSemenov/kern-orm/tree/main/packages/migrations) — Write PostgreSQL migrations with schema helpers, SQL, or TypeScript functions, ship them in a package, and test them.
+- [`kern-db`](https://github.com/IlyaSemenov/kern-orm/tree/main/packages/db) — The database layer under the other kern packages: ambient transactions, typed SQL queries, and test transactions.
 
 ### General-purpose libraries
 
+- [`ripple-di`](https://github.com/IlyaSemenov/ripple-di) — Next-generation dependency injection for TypeScript: override one dependency, and only what depends on it is rebuilt.
 - [`fehler`](https://github.com/IlyaSemenov/fehler) — Typed errors for TypeScript: expected failures as values, unexpected failures as exceptions.
 - [`attempt-limiter`](https://github.com/IlyaSemenov/attempt-limiter) — Declarative, outcome-aware rate limiting for TypeScript.
 - [`sort-fns`](https://github.com/IlyaSemenov/sort-fns) — Composable, type-safe comparators for native `sort()` and `toSorted()`.
