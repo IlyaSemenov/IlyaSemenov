@@ -14,6 +14,9 @@ PostgreSQL toolkit for TypeScript:
 - [`kern-jobs`](https://github.com/IlyaSemenov/kern-jobs) — Type-safe PostgreSQL job queue with transactional enqueue, deduplication, debouncing, batching, sequential queues, and lease-based recovery.
 - [`kern-migrations`](https://github.com/IlyaSemenov/kern-orm/tree/main/packages/migrations) — Write PostgreSQL migrations with schema helpers, SQL, or TypeScript functions, ship them in a package, and test them.
 - [`kern-db`](https://github.com/IlyaSemenov/kern-orm/tree/main/packages/db) — The database layer under the other kern packages: ambient transactions, typed SQL queries, and test transactions.
+- [`@kern-orm/pagination`](https://github.com/IlyaSemenov/kern-orm/tree/main/packages/pagination) — Bidirectional cursor and page-number pagination for kern-orm queries.
+- [`@kern-orm/reorder`](https://github.com/IlyaSemenov/kern-orm/tree/main/packages/reorder) — Move a kern-orm record to a position among the records of a query, such as a task inside a board column.
+- [`@kern-orm/orchid-interop`](https://github.com/IlyaSemenov/kern-orm/tree/main/packages/orchid-interop) — Run Orchid ORM and kern-orm queries in the same transactions while moving an application to kern-orm.
 
 ### General-purpose libraries
 
