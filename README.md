@@ -25,6 +25,7 @@ PostgreSQL toolkit for TypeScript:
 - [`attempt-limiter`](https://github.com/IlyaSemenov/attempt-limiter) — Declarative, outcome-aware rate limiting for TypeScript.
 - [`sort-fns`](https://github.com/IlyaSemenov/sort-fns) — Composable, type-safe comparators for native `sort()` and `toSorted()`.
 - [`namekit`](https://github.com/IlyaSemenov/namekit) — Parse a free-form personal name into its parts and infer its grammatical gender.
+- [`swearkit`](https://github.com/IlyaSemenov/swearkit) — Detect and censor profanity in text, with word forms, compounds, and obfuscated spellings, without flagging ordinary words that only look profane.
 - [`async-dedupe`](https://github.com/IlyaSemenov/async-dedupe) — Deduplicate concurrent calls to an async function.
 - [`json-mark`](https://github.com/IlyaSemenov/json-mark) — Serialize custom types in JSON with tagged strings.
 - [`intl-formats`](https://github.com/IlyaSemenov/intl-formats) — Functional wrappers around `Intl.DateTimeFormat` and `Intl.NumberFormat`.
