@@ -112,6 +112,7 @@ PostgreSQL toolkit for TypeScript:
 
 ## Coding agents
 
+- [`withagent`](https://github.com/IlyaSemenov/withagent) — Run Claude Code, Codex, OpenCode, and pi through a single CLI and TypeScript API.
 - **[bb](https://getbb.app) plugins**:
   - [`bb-plugin-git-plus`](https://github.com/IlyaSemenov/bb-plugin-git-plus) — Keyboard-first Git client to review your agent's changes as it works, stage what you approve with a keypress, and commit and push without leaving the thread.
   - [`bb-plugin-terminal-plus`](https://github.com/IlyaSemenov/bb-plugin-terminal-plus) — Terminal tabs in a thread's side panel, split into panes iTerm2-style.
