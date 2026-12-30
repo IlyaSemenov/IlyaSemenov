@@ -30,7 +30,7 @@ PostgreSQL toolkit for TypeScript:
 - [`masked-uuid`](https://github.com/IlyaSemenov/masked-uuid) — Short, reversible URL slugs for UUIDs that keep the UUIDv7 creation time private.
 - [`async-dedupe`](https://github.com/IlyaSemenov/async-dedupe) — Deduplicate concurrent calls to an async function.
 - [`json-mark`](https://github.com/IlyaSemenov/json-mark) — Serialize custom types in JSON with tagged strings.
-- [`intl-formats`](https://github.com/IlyaSemenov/intl-formats) — Functional wrappers around `Intl.DateTimeFormat` and `Intl.NumberFormat`.
+- [`intl-formats`](https://github.com/IlyaSemenov/intl-formats) — Functional wrappers around `Intl.DateTimeFormat`, `Intl.NumberFormat`, and `Intl.DurationFormat` for formatting dates, numbers, and durations.
 - [`valibotx`](https://github.com/IlyaSemenov/valibotx) — Tree-shakeable extensions for Valibot.
 
 <details>
