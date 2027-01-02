@@ -21,6 +21,7 @@ PostgreSQL toolkit for TypeScript:
 ### General-purpose libraries
 
 - [`ripple-di`](https://github.com/IlyaSemenov/ripple-di) — Next-generation dependency injection for TypeScript: override one dependency, and only what depends on it is rebuilt.
+- [`wortlaut`](https://github.com/IlyaSemenov/wortlaut) — Type-safe i18n for TypeScript, React, Vue, and Nuxt, where each message in the code is its own translation key.
 - [`fehler`](https://github.com/IlyaSemenov/fehler) — Typed errors for TypeScript: expected failures as values, unexpected failures as exceptions.
 - [`attempt-limiter`](https://github.com/IlyaSemenov/attempt-limiter) — Declarative, outcome-aware rate limiting for TypeScript.
 - [`sort-fns`](https://github.com/IlyaSemenov/sort-fns) — Composable, type-safe comparators for native `sort()` and `toSorted()`.
